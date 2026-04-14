@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sravya Adapa | Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Sravya Adapa."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand">Sravya Adapa</a>
+      <nav class="main-nav">
+        <a href="#projects">Projects</a>
+        <a href="about.html">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <h1 class="intro-title">
+            <span id="typing-text"></span><span class="cursor">|</span>
+          </h1>
+          <p class="intro-copy">
+            Welcome to my slightly chaotic, highly caffeinated corner of the internet where data meets deadlines, and "I'll just explore this dataset" somehow becomes a full-blown project. I'm a data analyst and grad student at UIUC, spending most of my time turning messy data into stories, insights, and the occasional existential crisis over missing values. I like building things that make sense of chaos... even if my process doesn't always look like it.
+          </p>
+          <p class="intro-copy">
+            <a class="learn-link" href="about.html">Learn more about me</a>
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-dark" id="open-talk-modal" type="button">Let's talk</button>
+            <a class="btn btn-light" href="Data/Sravya_Adapa_Resume.pdf" target="_blank" rel="noreferrer">View Resume</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img class="profile-pic" src="images/profile.png" alt="Sravya Adapa" />
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <a class="project-card" href="projects/uiuc-semester-planner.html">
+          <img src="images/uiuc-semester-planner-cover.png" alt="UIUC Semester Planner" />
+          <span class="project-title">UIUC Semester Planner</span>
+        </a>
+        <a class="project-card" href="projects/bridge-the-gap.html">
+          <img src="images/bridge-the-gap.png" alt="Bridge the Gap project" />
+          <span class="project-title">Bridge the Gap</span>
+        </a>
+        <a class="project-card" href="projects/tesla-supply-chain.html">
+          <img src="images/tesla-supply-chain.png" alt="Tesla Supply Chain Disruption Analysis project" />
+          <span class="project-title">Tesla Supply Chain Disruption Analysis</span>
+        </a>
+        <a class="project-card" href="projects/fraud-detection.html">
+          <img src="images/fraud-detection.png" alt="Contextual data augmentation for fraud detection project" />
+          <span class="project-title">Contextual Data Augmentation for Enhanced Fraud Detection in Financial Transactions</span>
+        </a>
+        <a class="project-card" href="projects/ma-text-mining.html">
+          <img src="images/ma-text-mining.png" alt="M and A prediction using text mining project" />
+          <span class="project-title">M&A Prediction Using Text Mining Techniques</span>
+        </a>
+        <!-- Chicago Crime Observatory — hidden until updated
+        <a class="project-card" href="projects/chicago-crime-observatory.html">
+          <img src="images/chicago-crime-observatory.png" alt="Chicago Crime Observatory project" />
+          <span class="project-title">Chicago Crime Observatory</span>
+        </a>
+        -->
+      </div>
+      <p class="view-all-wrap">
+        <a class="learn-link" href="projects/index.html">View all projects</a>
+      </p>
+    </section>
+
+    <section id="contact" class="contact-showcase">
+      <div class="contact-watermark" aria-hidden="true">Sravya Adapa</div>
+      <div class="contact-marquee" aria-label="Let's work together">
+        <div class="contact-marquee-rail">
+          <div class="contact-marquee-track">
+            <span>Let's work together <span class="contact-star">✶</span></span>
+            <span>Let's work together <span class="contact-star">✶</span></span>
+            <span>Let's work together <span class="contact-star">✶</span></span>
+            <span>Let's work together <span class="contact-star">✶</span></span>
+          </div>
+          <div class="contact-marquee-track" aria-hidden="true">
+            <span>Let's work together <span class="contact-star">✶</span></span>
+            <span>Let's work together <span class="contact-star">✶</span></span>
+            <span>Let's work together <span class="contact-star">✶</span></span>
+            <span>Let's work together <span class="contact-star">✶</span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-details">
+        <p class="contact-email contact-line">
+          <button id="open-talk-modal-contact" type="button" class="contact-email-trigger" aria-label="Open contact popup">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 6.75A1.75 1.75 0 0 1 4.75 5h14.5A1.75 1.75 0 0 1 21 6.75v10.5A1.75 1.75 0 0 1 19.25 19H4.75A1.75 1.75 0 0 1 3 17.25V6.75zm1.9.35 6.52 5.12a.94.94 0 0 0 1.16 0l6.52-5.12A.25.25 0 0 0 18.95 7H5.05a.25.25 0 0 0-.15.1z"/>
+            </svg>
+            <span>nadapa2@illinois.edu</span>
+          </button>
+        </p>
+        <p class="contact-phone contact-line">
+          <a href="tel:9457139476">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7.06 2.94a1.5 1.5 0 0 1 1.72-.33l2.5 1.12a1.5 1.5 0 0 1 .81 1.8l-.64 2.3a1.5 1.5 0 0 1-1.48 1.1H8.9a12.06 12.06 0 0 0 6.17 6.17v-1.07a1.5 1.5 0 0 1 1.1-1.48l2.3-.64a1.5 1.5 0 0 1 1.8.81l1.12 2.5a1.5 1.5 0 0 1-.33 1.72l-1.35 1.35a2.25 2.25 0 0 1-2.22.57C10.4 18.1 5.9 13.6 4.14 7.51a2.25 2.25 0 0 1 .57-2.22l1.35-1.35z"/>
+            </svg>
+            <span>+1 945 713 9476</span>
+          </a>
+        </p>
+      </div>
+
+      <div class="social-row contact-social-row">
+        <a
+          class="social-icon"
+          href="https://github.com/sravya-Adapa"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="GitHub"
+          title="GitHub"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.51 2.87 8.33 6.84 9.68.5.1.68-.22.68-.5 0-.24-.01-1.04-.01-1.88-2.78.62-3.37-1.21-3.37-1.21-.45-1.19-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .08 1.53 1.06 1.53 1.06.89 1.57 2.34 1.11 2.91.85.09-.67.35-1.12.63-1.38-2.22-.26-4.55-1.14-4.55-5.08 0-1.12.39-2.03 1.03-2.74-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05A9.32 9.32 0 0 1 12 6.91c.85 0 1.7.12 2.5.36 1.9-1.33 2.74-1.05 2.74-1.05.55 1.41.2 2.46.1 2.72.64.71 1.03 1.62 1.03 2.74 0 3.95-2.34 4.82-4.57 5.07.36.32.68.95.68 1.92 0 1.39-.01 2.5-.01 2.84 0 .28.18.61.69.5A10.27 10.27 0 0 0 22 12.23C22 6.58 17.52 2 12 2z"/>
+          </svg>
+        </a>
+        <a
+          class="social-icon"
+          href="https://www.linkedin.com/in/sravya-adapa-naga/"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="LinkedIn"
+          title="LinkedIn"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6.94 8.5a1.67 1.67 0 1 1 0-3.34 1.67 1.67 0 0 1 0 3.34zM5.5 9.75h2.88V19H5.5V9.75zm4.69 0h2.76v1.26h.04c.38-.73 1.32-1.5 2.72-1.5 2.91 0 3.45 1.96 3.45 4.52V19h-2.88v-4.4c0-1.05-.02-2.4-1.43-2.4-1.43 0-1.65 1.14-1.65 2.32V19h-2.88V9.75z"/>
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="talk-modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="talk-title">
+      <button class="modal-close" id="close-talk-modal" type="button" aria-label="Close">
+        &times;
+      </button>
+      <h3 id="talk-title">Let's Connect!</h3>
+      <div class="email-row">
+        <p id="email-text">nadapa2@illinois.edu</p>
+        <button class="btn btn-dark" id="copy-email" type="button">Copy Email</button>
+      </div>
+      <p class="modal-note">
+        Please include <strong>"PORTFOLIO"</strong> in your subject line.
+        This helps me prioritize your message quickly.
+      </p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Sravya Adapa</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

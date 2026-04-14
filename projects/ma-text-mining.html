@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M&amp;A Prediction Using Text Mining | Sravya Adapa</title>
+  <meta
+    name="description"
+    content="A machine learning system that predicts merger & acquisition events by combining financial data with textual signals from news."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body class="case-study-body case-study-neutral project-story">
+  <header class="project-page-header">
+    <div class="container project-page-nav">
+      <a href="../index.html#projects" class="project-back">← Back</a>
+      <a href="../index.html" class="project-home">Sravya Adapa</a>
+    </div>
+  </header>
+
+  <main class="project-story-main">
+    <section class="bridge-snap-section bridge-gap-section" aria-labelledby="hero-heading">
+      <div class="container bridge-scroll-card">
+        <div class="case-hero-text">
+          <p class="case-eyebrow">Machine learning · Text mining · M&amp;A prediction</p>
+          <h1 id="hero-heading">M&amp;A Prediction Using Text Mining</h1>
+          <p class="case-tagline">
+            A machine learning system that predicts merger &amp; acquisition events by combining financial data with textual signals from news.
+          </p>
+          <p class="case-hook">
+            Built a predictive model that goes beyond traditional financial indicators by incorporating news sentiment, entity relationships, and contextual embeddings to identify potential M&amp;A activity.
+          </p>
+          <p class="case-lead">
+            Instead of relying only on numbers, this system answers: "What if the market is signaling something before the balance sheet does?"
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bridge-snap-section bridge-gap-section" aria-labelledby="problem-heading">
+      <div class="container bridge-scroll-card">
+        <section class="case-section" aria-labelledby="problem-heading">
+          <h2 id="problem-heading">The problem</h2>
+          <div class="case-split">
+            <div class="case-split-col">
+              <h3 class="case-split-title">For Analysts &amp; Investors</h3>
+              <ul class="case-split-list">
+                <li>M&amp;A prediction traditionally relies only on structured financial data.</li>
+                <li>Market signals hidden in news and text are ignored.</li>
+                <li>Early indicators of acquisitions are difficult to capture.</li>
+              </ul>
+            </div>
+            <div class="case-split-col">
+              <h3 class="case-split-title">The System Gap</h3>
+              <ul class="case-split-list">
+                <li>No integration of textual + financial data in prediction pipelines.</li>
+                <li>Unstructured data (news headlines) is noisy and hard to process.</li>
+                <li>Entity relationships and sentiment signals are underutilized.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="bridge-snap-section bridge-gap-section" aria-labelledby="solution-heading">
+      <div class="container bridge-scroll-card">
+        <section class="case-section" aria-labelledby="solution-heading">
+          <h2 id="solution-heading">Solution</h2>
+          <p>
+            A hybrid prediction system combining financial metrics with text-derived intelligence:
+          </p>
+
+          <div class="case-solution-grid">
+            <div class="case-solution-card">
+              <h3>Unified Feature Layer</h3>
+              <p>
+                Financial ratios (EV, EBITDA, Debt, etc.); Word2Vec embeddings (100-dim reduced to top 50 features);
+                aggregated sentiment scores.
+              </p>
+            </div>
+            <div class="case-solution-card">
+              <h3>Model Architecture</h3>
+              <p>
+                XGBoost classifier trained on numerical-only features and combined (financial + text) features.
+              </p>
+            </div>
+            <div class="case-solution-card">
+              <h3>Data Balancing</h3>
+              <p>
+                Applied SMOTE to address class imbalance.
+              </p>
+            </div>
+            <div class="case-solution-card">
+              <h3>Intelligent Signals</h3>
+              <p>
+                Entity co-occurrence patterns via NER and context-aware embeddings with Word2Vec.
+              </p>
+            </div>
+          </div>
+
+          <div class="case-arch-diagram-row">
+            <h3 class="case-heading-side-vertical" id="arch-diagram-heading">Architecture diagram</h3>
+            <figure
+              class="case-architecture case-architecture--diagram case-architecture--diagram-nozoom"
+              aria-labelledby="arch-diagram-heading"
+            >
+              <img src="../images/ma-architecture-diagram.png" alt="M&amp;A text mining architecture diagram" />
+            </figure>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="bridge-snap-section bridge-gap-section" aria-labelledby="impact-heading">
+      <div class="container bridge-scroll-card">
+        <section class="case-section" aria-labelledby="impact-heading">
+          <h2 id="impact-heading">Impact</h2>
+          <div class="case-impact-block">
+            <ul class="case-impact-list">
+              <li>Accuracy improved from 73.9% → 88.5% with text + financial features.</li>
+              <li>F1 score for the M&amp;A class improved from 0.17 → 0.40.</li>
+              <li>Reduced false negatives by capturing early textual signals.</li>
+              <li>Final model achieved ~89.6% accuracy on test data.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="bridge-snap-section bridge-gap-section" aria-labelledby="validation-heading">
+      <div class="container bridge-scroll-card">
+        <section class="case-section" aria-labelledby="validation-heading">
+          <h2 id="validation-heading">Statistical Validation</h2>
+          <div class="case-hard-box">
+            <p>
+              Paired t-test confirmed improvements were significant (p = 0.0001).
+              Market sentiment was modeled using FinBERT.
+            </p>
+          </div>
+        </section>
+        <p class="case-footer-nav">
+          <a class="back-link" href="../index.html#projects">← Back to all projects</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="../script.js"></script>
+</body>
+</html>

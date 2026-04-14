@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UIUC Semester Planner | Sravya Adapa</title>
+  <meta
+    name="description"
+    content="Full-stack academic planner for UIUC: FastAPI, MongoDB, React, and AI-powered pathways."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body class="case-study-body case-study-neutral project-story">
+  <header class="project-page-header">
+    <div class="container project-page-nav">
+      <a href="../index.html#projects" class="project-back">← Back</a>
+      <a href="../index.html" class="project-home">Sravya Adapa</a>
+    </div>
+  </header>
+
+  <main class="project-story-main">
+    <section class="bridge-snap-section bridge-gap-section" aria-labelledby="hero-heading">
+      <div class="container bridge-scroll-card">
+        <div class="case-hero-text">
+          <p class="case-eyebrow">Full-stack product · Data pipelines · AI</p>
+          <h1 id="hero-heading">UIUC Semester Planner</h1>
+          <p class="case-tagline">
+            A data-driven planning system that connects career goals to course decisions using integrated pipelines and AI.
+          </p>
+          <p class="case-hook">
+            Built a system that turns career goals into semester-by-semester course plans using unified academic data and AI.
+          </p>
+          <p class="case-lead">
+            Students move from “What career do I want?” to “What should I take next semester?” without juggling Reddit,
+            Rate My Professor, and the course catalog in parallel. I unified fragmented sources into one queryable backend
+            and layered AI on top for personalized, multi-semester roadmaps.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bridge-snap-section bridge-gap-section" aria-labelledby="problem-heading">
+      <div class="container bridge-scroll-card">
+        <section class="case-section" aria-labelledby="problem-heading">
+          <h2 id="problem-heading">The problem</h2>
+          <div class="case-split">
+            <div class="case-split-col">
+              <h3 class="case-split-title">For students</h3>
+              <ul class="case-split-list">
+                <li>Career aligned course planning is fragmented across multiple platforms.</li>
+                <li>Prerequisites, timing, and professor quality are hard to evaluate together.</li>
+                <li>Decision-making requires stitching together incomplete and inconsistent data.</li>
+              </ul>
+            </div>
+            <div class="case-split-col">
+              <h3 class="case-split-title">The system gap</h3>
+              <ul class="case-split-list">
+                <li>No unified pipeline linking <strong>major + progress + career intent → course plan</strong>.</li>
+                <li>Data lived in silos and wasn’t easily queryable.</li>
+                <li>Existing tools lacked transparency and explainability.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="bridge-snap-section bridge-gap-section" aria-labelledby="solution-heading">
+      <div class="container bridge-scroll-card">
+        <section class="case-section" aria-labelledby="solution-heading">
+          <h2 id="solution-heading">Solution</h2>
+          <div class="case-solution-grid case-solution-grid--compact">
+            <div class="case-solution-card">
+              <h3>Unified data layer</h3>
+              <p>Multiple sources integrated into a schema the app and APIs can query consistently.</p>
+            </div>
+            <div class="case-solution-card">
+              <h3>AI</h3>
+              <p>OpenAI for career pathways and course tagging; recommendations stay tied to real course records.</p>
+            </div>
+            <div class="case-solution-card">
+              <h3>Frontend (React + Vite)</h3>
+              <p>UI with Firebase Authentication and protected flows against the backend.</p>
+            </div>
+            <div class="case-solution-card">
+              <h3>End-to-end planning</h3>
+              <p>Multi-semester roadmaps students can adjust—not a one-off course picker.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="bridge-snap-section bridge-gap-section" aria-labelledby="arch-heading">
+      <div class="container bridge-scroll-card">
+        <section class="case-section" aria-labelledby="arch-heading">
+          <h2 id="arch-heading">Architecture</h2>
+          <figure class="case-architecture case-architecture--diagram">
+            <img
+              src="../images/uiuc-architecture-diagram.png"
+              alt="Architecture: Data Sources (Course API, professor ratings GraphQL, GitHub, others) via ETL to MongoDB; Fast API with Open AI GPT 5 Mini for pathways and course tagging; to UI/UX."
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+        </section>
+      </div>
+    </section>
+
+    <section class="bridge-snap-section bridge-gap-section" aria-labelledby="demo-heading">
+      <div class="container bridge-scroll-card">
+        <section class="case-section case-section--demo" aria-labelledby="demo-heading">
+          <h2 id="demo-heading">Demo</h2>
+          <p>
+            Product walkthrough on Loom.
+            <a
+              href="https://www.loom.com/share/a217dc7839544fe8b6dc2b101acbd14f"
+              target="_blank"
+              rel="noreferrer"
+            >Open in Loom</a>
+            if the embed does not load.
+          </p>
+          <div class="case-video-wrap case-video-wrap--embed">
+            <iframe
+              src="https://www.loom.com/embed/a217dc7839544fe8b6dc2b101acbd14f"
+              title="UIUC Semester Planner — demo recording (Loom)"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="bridge-snap-section bridge-gap-section" aria-labelledby="uiuc-impact-heading">
+      <div class="container bridge-scroll-card">
+        <section class="case-section" aria-labelledby="uiuc-impact-heading">
+          <h2 id="uiuc-impact-heading">Impact</h2>
+          <div class="case-stats case-stats--three" aria-label="Impact metrics">
+            <div class="case-stat">
+              <p class="case-stat-value">1000+</p>
+              <p class="case-stat-label">Course and instructor records aggregated into one queryable system</p>
+            </div>
+            <div class="case-stat">
+              <p class="case-stat-value">Hours → min</p>
+              <p class="case-stat-label">Planning workflow compressed from manual research to guided, data-backed steps</p>
+            </div>
+            <div class="case-stat">
+              <p class="case-stat-value">4+</p>
+              <p class="case-stat-label">Sources integrated: catalog data, instructor signals, GitHub, and APIs</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="bridge-snap-section bridge-gap-section" aria-labelledby="role-heading">
+      <div class="container bridge-scroll-card">
+        <section class="case-section" aria-labelledby="role-heading">
+          <h2 id="role-heading">My role</h2>
+          <p>I owned the technical spine of the product and led execution:</p>
+          <ul class="case-role-list">
+            <li>Led system design and technical direction for the team.</li>
+            <li>Built the end-to-end data pipeline: scraping → integration → schema design.</li>
+            <li>Implemented backend services and the FastAPI layer.</li>
+            <li>Aligned AI outputs with structured data so recommendations stayed grounded in real offerings.</li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <section class="bridge-snap-section bridge-gap-section" aria-labelledby="links-heading">
+      <div class="container bridge-scroll-card">
+        <section class="case-section case-project-links" aria-labelledby="links-heading">
+          <h2 id="links-heading">Project links</h2>
+          <div class="case-link-row">
+            <a
+              class="case-project-btn"
+              href="https://github.com/sravya-Adapa/UIUC_Semester_Planner"
+              target="_blank"
+              rel="noreferrer"
+            >GitHub repository</a>
+            <a
+              class="case-project-btn case-project-btn--secondary"
+              href="https://uiuc-semester-planner.onrender.com/"
+              target="_blank"
+              rel="noreferrer"
+            >Live site</a>
+          </div>
+        </section>
+        <p class="case-footer-nav">
+          <a class="back-link" href="../index.html#projects">← Back to all projects</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="../script.js"></script>
+</body>
+</html>
